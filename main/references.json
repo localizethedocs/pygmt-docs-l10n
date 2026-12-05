@@ -16,9 +16,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-10-04 19:36:42 +0800",
-        "hash" : "7975ff4a33b7ac9995250bc2736bbde66d3a805a",
-        "title" : "Figure.subplot: Add an inline example (#4938)"
+        "date" : "2026-11-30 17:20:42 +0800",
+        "hash" : "317858e40448c24dcdae63df5d3daefb014982b0",
+        "title" : "Fix a few broken links (#5002)"
       }
     },
     "zh_TW" : 
@@ -26,9 +26,9 @@
       "branch" : "main",
       "commit" : 
       {
-        "date" : "2026-10-04 19:36:42 +0800",
-        "hash" : "7975ff4a33b7ac9995250bc2736bbde66d3a805a",
-        "title" : "Figure.subplot: Add an inline example (#4938)"
+        "date" : "2026-11-30 17:20:42 +0800",
+        "hash" : "317858e40448c24dcdae63df5d3daefb014982b0",
+        "title" : "Fix a few broken links (#5002)"
       }
     }
   },
