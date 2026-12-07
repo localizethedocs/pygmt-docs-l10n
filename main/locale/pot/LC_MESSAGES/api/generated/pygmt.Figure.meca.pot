@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -243,37 +243,37 @@ msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
 #: of pygmt.src.meca.meca:58
-msgid "L = outline"
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:59
 msgid "T = nodal"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:60
+#: of pygmt.src.meca.meca:59
 msgid "B = frame"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:61
+#: of pygmt.src.meca.meca:60
 msgid "C = cmap"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:62
+#: of pygmt.src.meca.meca:61
 msgid "E = extension_fill"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:63
+#: of pygmt.src.meca.meca:62
 msgid "G = compression_fill"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:64
+#: of pygmt.src.meca.meca:63
 msgid "J = projection"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
+#: of pygmt.src.meca.meca:64
+msgid "L = outline"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
@@ -578,14 +578,15 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:174
+#: of pygmt.src.meca.meca:175
 msgid ""
-"[*pen*]. Draw circumference and nodal planes of the beachball. Use *pen* to "
-"set  the pen attributes for this feature [Default is set via ``pen``]."
+"Draw circumference and nodal planes of the beachball. Use ``True`` for the "
+"pen set via ``pen``, or pass a string to set the pen attributes for this "
+"feature."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:178
+#: of pygmt.src.meca.meca:177
 msgid ""
 "[*nplane*][/*pen*]. Plot the nodal planes and outline the bubble which is "
 "transparent. If *nplane* is  - ``0`` or ``True``: both nodal planes are "
@@ -598,29 +599,29 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:178
+#: of pygmt.src.meca.meca:177
 msgid ""
 "[*nplane*][/*pen*]. Plot the nodal planes and outline the bubble which is "
 "transparent. If *nplane* is"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:182
+#: of pygmt.src.meca.meca:181
 msgid "``0`` or ``True``: both nodal planes are plotted [Default]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:183
+#: of pygmt.src.meca.meca:182
 msgid "``1``: only the first nodal plane is plotted."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:184
+#: of pygmt.src.meca.meca:183
 msgid "``2``: only the second nodal plane is plotted."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:186
+#: of pygmt.src.meca.meca:185
 msgid ""
 "Use /*pen* to set the pen attributes for this feature [Default is set via "
 "``pen``]. For double couple mechanisms, ``nodal`` renders the beachball "
@@ -630,7 +631,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:193
+#: of pygmt.src.meca.meca:192
 msgid ""
 "File name of a CPT file or a series of comma-separated colors (e.g., "
 "*color1,color2,color3*) to build a linear continuous CPT from those colors "
@@ -644,7 +645,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:193
+#: of pygmt.src.meca.meca:192
 msgid ""
 "File name of a CPT file or a series of comma-separated colors (e.g., "
 "*color1,color2,color3*) to build a linear continuous CPT from those colors "
@@ -654,7 +655,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:200
+#: of pygmt.src.meca.meca:199
 msgid ""
 "For GMT 6.7.0, a colormap set up via ``pygmt.makecpt`` and applied as "
 "``cmap=True`` is ignored. For details, please see the upstream GMT `issue "
@@ -663,21 +664,21 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:205
+#: of pygmt.src.meca.meca:204
 msgid ""
 "Do **not** skip symbols that fall outside the frame boundaries [Default is "
 "``False``, i.e., plot symbols inside the frame boundaries only]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:208
+#: of pygmt.src.meca.meca:207
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:210
+#: of pygmt.src.meca.meca:209
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -685,7 +686,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:215
+#: of pygmt.src.meca.meca:214
 msgid ""
 "Set frame and axes attributes for the plot. It can be a bool, ``\"none\"``, "
 "a :class:`pygmt.params.Frame` or :class:`pygmt.params.Axis` object. Raw GMT "
@@ -699,12 +700,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:224
+#: of pygmt.src.meca.meca:223
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:227
+#: of pygmt.src.meca.meca:226
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode.  - ``True`` to advance to the next panel in "
@@ -715,36 +716,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:227
+#: of pygmt.src.meca.meca:226
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:230
+#: of pygmt.src.meca.meca:229
 msgid "``True`` to advance to the next panel in the selected order."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:231
+#: of pygmt.src.meca.meca:230
 msgid "*index* to specify the index of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:232
+#: of pygmt.src.meca.meca:231
 msgid "(*row*, *col*) to specify the row and column of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:234
+#: of pygmt.src.meca.meca:233
 msgid ""
 "The panel order is determined by the :meth:`Figure.subplot` method. *row*, "
 "*col* and *index* all start at 0."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:237
+#: of pygmt.src.meca.meca:236
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint.  "
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
@@ -763,34 +764,34 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:237
+#: of pygmt.src.meca.meca:236
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:239
+#: of pygmt.src.meca.meca:238
 msgid ""
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
 "(*azimuth*, *elevation*), or (*azimuth*, *elevation*, *zlevel*)."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:242
+#: of pygmt.src.meca.meca:241
 msgid ""
 "*azimuth*: Azimuth angle of the viewpoint in degrees [Default is 180, i.e., "
 "looking from south to north]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:244
+#: of pygmt.src.meca.meca:243
 msgid ""
 "*elevation*: Elevation angle of the viewpoint above the horizon [Default is "
 "90, i.e., looking straight down at nadir]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:246
+#: of pygmt.src.meca.meca:245
 msgid ""
 "*zlevel*: Z-level at which 2-D elements (e.g., the plot frame) are drawn. "
 "Only applied when used together with ``zsize`` or ``zscale``. [Default is at "
@@ -798,7 +799,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:250
+#: of pygmt.src.meca.meca:249
 msgid ""
 "Alternatively, set ``perspective=True`` to reuse the perspective setting "
 "from the previous plotting method, or pass a string following the full GMT "
@@ -808,7 +809,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:255
+#: of pygmt.src.meca.meca:254
 msgid ""
 "Set transparency level, in [0-100] percent range [Default is ``0``, i.e., "
 "opaque]. Only visible when PDF or raster format output is selected. Only the "
@@ -817,12 +818,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:263
+#: of pygmt.src.meca.meca:262
 msgid "Examples"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/meca.py:docstring
-#: of pygmt.src.meca.meca:264
+#: of pygmt.src.meca.meca:263
 msgid "Plot a single focal mechanism using the Aki and Richards convention:"
 msgstr ""
 

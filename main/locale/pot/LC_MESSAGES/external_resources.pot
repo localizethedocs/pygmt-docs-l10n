@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -37,8 +37,8 @@ msgstr ""
 msgid "Tutorials"
 msgstr ""
 
-#: ../../../external_resources.md:19
-msgid "**2024 AGU PREWS9: Mastering Geospatial Visualizations with GMT/PyGMT**"
+#: ../../../external_resources.md:15
+msgid "2024 AGU PREWS9: Mastering Geospatial Visualizations with GMT/PyGMT"
 msgstr ""
 
 #: ../../../external_resources.md:21
@@ -47,178 +47,178 @@ msgid ""
 "bc68-387fc13ca61f)"
 msgstr ""
 
-#: ../../../external_resources.md:23
+#: ../../../external_resources.md:15
 msgid ""
 "Wei Ji Leong, Yvonne Fröhlich, Jing-Hui Tong, Federico Esteban, Max Jones, "
 "Andre Belem"
 msgstr ""
 
-#: ../../../external_resources.md:30
-msgid "**2024 PyGMT Webinar using Google Colab (in Portuguese)**"
+#: ../../../external_resources.md:24
+msgid "2024 PyGMT Webinar using Google Colab (in Portuguese)"
 msgstr ""
 
-#: ../../../external_resources.md:32
+#: ../../../external_resources.md:30
 msgid ""
 "![](https://github.com/andrebelem/Oficina_PyGMT/raw/main/Datasets/"
 "3D_sample.png)"
 msgstr ""
 
-#: ../../../external_resources.md:34 ../../../external_resources.md:111
-#: ../../../external_resources.md:122
+#: ../../../external_resources.md:24 ../../../external_resources.md:87
+#: ../../../external_resources.md:96
 msgid "Andre Belem"
 msgstr ""
 
-#: ../../../external_resources.md:41
-msgid "**2022 EGU SC5.2: Crafting beautiful maps with PyGMT**"
+#: ../../../external_resources.md:33
+msgid "2022 EGU SC5.2: Crafting beautiful maps with PyGMT"
 msgstr ""
 
-#: ../../../external_resources.md:43
+#: ../../../external_resources.md:39
 msgid ""
 "![](https://user-images.githubusercontent.com/3974108/171653272-efaceeb1-"
 "a253-44a1-bddc-36bc9498c19b.png)"
 msgstr ""
 
-#: ../../../external_resources.md:45
+#: ../../../external_resources.md:33
 msgid "Wei Ji Leong, Leonardo Uieda, Max Jones, Andre Belem"
 msgstr ""
 
-#: ../../../external_resources.md:52
-msgid "**2021 PyGMT Tutorial**"
+#: ../../../external_resources.md:42
+msgid "2021 PyGMT Tutorial"
 msgstr ""
 
-#: ../../../external_resources.md:54
+#: ../../../external_resources.md:48
 msgid ""
 "![](https://user-images.githubusercontent.com/"
 "23487320/172058757-9b68f7ae-7a3f-4f48-9df6-9a065d6cd448.png)"
 msgstr ""
 
-#: ../../../external_resources.md:56
+#: ../../../external_resources.md:42
 msgid "MIGG-NTU"
 msgstr ""
 
-#: ../../../external_resources.md:63
-msgid "**2021 PyGMT course at the UAF Geophysical Institute**"
+#: ../../../external_resources.md:51
+msgid "2021 PyGMT course at the UAF Geophysical Institute"
 msgstr ""
 
-#: ../../../external_resources.md:65
+#: ../../../external_resources.md:57
 msgid ""
 "![](https://user-images.githubusercontent.com/"
 "3974108/172042115-3f700c16-0f78-49d3-9e8d-87c77e4c0444.png)"
 msgstr ""
 
-#: ../../../external_resources.md:67 ../../../external_resources.md:78
-#: ../../../external_resources.md:89
+#: ../../../external_resources.md:51 ../../../external_resources.md:60
+#: ../../../external_resources.md:69
 msgid "Liam Toney"
 msgstr ""
 
-#: ../../../external_resources.md:74
+#: ../../../external_resources.md:60
 msgid ""
-"**2021 Remote Online Sessions for Emerging Seismologists (ROSES): Unit 5 - "
-"Mapping**"
+"2021 Remote Online Sessions for Emerging Seismologists (ROSES): Unit 5 - "
+"Mapping"
 msgstr ""
 
-#: ../../../external_resources.md:76
+#: ../../../external_resources.md:66
 msgid ""
 "![](https://user-images.githubusercontent.com/3974108/172055872-b81057b6-"
 "aef3-473f-8f42-1cc82a68d188.jpg)"
 msgstr ""
 
-#: ../../../external_resources.md:85
+#: ../../../external_resources.md:69
 msgid ""
-"**2020 Remote Online Sessions for Emerging Seismologists (ROSES): Unit 8 - "
-"PyGMT**"
+"2020 Remote Online Sessions for Emerging Seismologists (ROSES): Unit 8 - "
+"PyGMT"
 msgstr ""
 
-#: ../../../external_resources.md:87
+#: ../../../external_resources.md:75
 msgid ""
 "![](https://user-images.githubusercontent.com/"
 "3974108/172055922-8df68c00-4115-42f4-83ae-13a971fef846.png)"
 msgstr ""
 
-#: ../../../external_resources.md:96
-msgid "**2019 PyGMT Workshop at FOSS4G Oceania**"
+#: ../../../external_resources.md:78
+msgid "2019 PyGMT Workshop at FOSS4G Oceania"
 msgstr ""
 
-#: ../../../external_resources.md:98
+#: ../../../external_resources.md:84
 msgid ""
 "![](https://github.com/GenericMappingTools/foss4g2019oceania/releases/"
 "download/v1/picton_3d_dsm_view.png)"
 msgstr ""
 
-#: ../../../external_resources.md:100 ../../../external_resources.md:161
+#: ../../../external_resources.md:78 ../../../external_resources.md:129
 msgid "Wei Ji Leong"
 msgstr ""
 
-#: ../../../external_resources.md:107
-msgid "**Crafting 3D maps of Antarctica with PyGMT and the IBCSO V2**"
+#: ../../../external_resources.md:87
+msgid "Crafting 3D maps of Antarctica with PyGMT and the IBCSO V2"
 msgstr ""
 
-#: ../../../external_resources.md:109
+#: ../../../external_resources.md:93
 msgid ""
 "![](https://github.com/andrebelem/3D-Antarctic-maps/raw/main/3D-Antarctic-"
 "Maps.png)"
 msgstr ""
 
-#: ../../../external_resources.md:118
-msgid "**Planetary Maps (in PyGMT)**"
+#: ../../../external_resources.md:96
+msgid "Planetary Maps (in PyGMT)"
 msgstr ""
 
-#: ../../../external_resources.md:120
+#: ../../../external_resources.md:102
 msgid "![](https://github.com/andrebelem/MarsMaps/raw/main/JezeroCrater.png)"
 msgstr ""
 
-#: ../../../external_resources.md:129
-msgid "**PyGMT-HOWTO**"
+#: ../../../external_resources.md:105
+msgid "PyGMT-HOWTO"
 msgstr ""
 
-#: ../../../external_resources.md:131
+#: ../../../external_resources.md:111
 msgid ""
 "![](https://github.com/tktmyd/pygmt-howto-jp/raw/main/src/basics/fig/pygmt-"
 "coastline.png)"
 msgstr ""
 
-#: ../../../external_resources.md:133
+#: ../../../external_resources.md:105
 msgid "Takuto Maeda"
 msgstr ""
 
-#: ../../../external_resources.md:138
+#: ../../../external_resources.md:116
 msgid "Examples from Publications and Posters"
 msgstr ""
 
-#: ../../../external_resources.md:146
-msgid "**GMT and PyGMT plotting examples**"
+#: ../../../external_resources.md:120
+msgid "GMT and PyGMT plotting examples"
 msgstr ""
 
-#: ../../../external_resources.md:148
+#: ../../../external_resources.md:126
 msgid ""
 "![](https://user-images.githubusercontent.com/3974108/172055991-c0646f6c-"
 "d130-474f-b46a-5587483998cb.jpg)"
 msgstr ""
 
-#: ../../../external_resources.md:150
+#: ../../../external_resources.md:120
 msgid "Michael Grund"
 msgstr ""
 
-#: ../../../external_resources.md:157
-msgid "**NZ Antarctic Science Conference 2021 poster**"
+#: ../../../external_resources.md:129
+msgid "NZ Antarctic Science Conference 2021 poster"
 msgstr ""
 
-#: ../../../external_resources.md:159
+#: ../../../external_resources.md:135
 msgid ""
 "![](https://user-images.githubusercontent.com/"
 "23487320/107176140-6aa4e580-6a33-11eb-8f30-1a7913788d6c.png)"
 msgstr ""
 
-#: ../../../external_resources.md:168
-msgid "**PyGMT plotting examples**"
+#: ../../../external_resources.md:138
+msgid "PyGMT plotting examples"
 msgstr ""
 
-#: ../../../external_resources.md:170
+#: ../../../external_resources.md:144
 msgid ""
 "![](https://github.com/yvonnefroehlich/gmt-pygmt-plotting/raw/main/_images/"
 "github_maps_readme_main.png)"
 msgstr ""
 
-#: ../../../external_resources.md:172
+#: ../../../external_resources.md:138
 msgid "Yvonne Fröhlich"
 msgstr ""

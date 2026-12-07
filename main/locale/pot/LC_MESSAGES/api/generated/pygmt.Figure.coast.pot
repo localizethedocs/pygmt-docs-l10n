@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -316,8 +316,8 @@ msgid "``\"c\"``: Canals (types ``8`` - ``10``)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:92 pygmt.src.coast.coast:126
-#: pygmt.src.coast.coast:149
+#: of pygmt.src.coast.coast:92 pygmt.src.coast.coast:118
+#: pygmt.src.coast.coast:141
 msgid "Example usage:"
 msgstr ""
 
@@ -344,27 +344,6 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
 #: of pygmt.src.coast.coast:101
 msgid ""
-"Draw a map scale bar on the plot.  .. deprecated:: 0.19.0      "
-"Use :meth:`pygmt.Figure.scalebar` instead. This parameter is maintained "
-"for     backward compatibility and accepts raw GMT CLI strings for the ``-"
-"L``     option."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:101
-msgid "Draw a map scale bar on the plot."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:105
-msgid ""
-"Use :meth:`pygmt.Figure.scalebar` instead. This parameter is maintained for "
-"backward compatibility and accepts raw GMT CLI strings for the ``-L`` option."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:109
-msgid ""
 "Draw a background box behind the map scale or rose. If set to ``True``, a "
 "simple rectangular box is drawn using :gmt-term:`MAP_FRAME_PEN`. To "
 "customize the box appearance, pass a :class:`pygmt.params.Box` object to "
@@ -372,7 +351,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:114
+#: of pygmt.src.coast.coast:106
 msgid ""
 "Draw political boundaries. Specify the type of boundary to draw, and "
 "optionally append a pen attribute, in the format *border*\\ /*pen* [Default "
@@ -389,7 +368,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:114
+#: of pygmt.src.coast.coast:106
 msgid ""
 "Draw political boundaries. Specify the type of boundary to draw, and "
 "optionally append a pen attribute, in the format *border*\\ /*pen* [Default "
@@ -398,44 +377,44 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:119
+#: of pygmt.src.coast.coast:111
 msgid "Choose from the following border types:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:121
+#: of pygmt.src.coast.coast:113
 msgid "``1``: National boundaries"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:122
+#: of pygmt.src.coast.coast:114
 msgid "``2``: State boundaries within the Americas"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:123
+#: of pygmt.src.coast.coast:115
 msgid "``3``: Marine boundaries"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:124
+#: of pygmt.src.coast.coast:116
 msgid "``\"a\"``: All boundaries (types ``1`` - ``3``)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:128
+#: of pygmt.src.coast.coast:120
 msgid "``borders=1``: Draw national boundaries with default pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:129
+#: of pygmt.src.coast.coast:121
 msgid ""
 "``borders=\"1/0.5p,red\"``: Draw national boundaries with a 0.5-point red "
 "pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:130
+#: of pygmt.src.coast.coast:122
 msgid ""
 "``borders=[\"1/0.5p,red\", \"2/0.3p,blue,dashed\"]``: Draw national "
 "boundaries with a 0.5-point red pen and state boundaries with a 0.3-point "
@@ -443,7 +422,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:134
+#: of pygmt.src.coast.coast:126
 msgid ""
 "Draw shorelines. Specify the pen attributes for shorelines [Default pen is "
 "``\"0.25p,black,solid\"``]. Shorelines have four levels; by default, the "
@@ -463,7 +442,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:134
+#: of pygmt.src.coast.coast:126
 msgid ""
 "Draw shorelines. Specify the pen attributes for shorelines [Default pen is "
 "``\"0.25p,black,solid\"``]. Shorelines have four levels; by default, the "
@@ -475,58 +454,58 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:142
+#: of pygmt.src.coast.coast:134
 msgid "Choose from the following shoreline levels:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:144
+#: of pygmt.src.coast.coast:136
 msgid "``1``: Coastline"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:145
+#: of pygmt.src.coast.coast:137
 msgid "``2``: Lakeshore"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:146
+#: of pygmt.src.coast.coast:138
 msgid "``3``: Island-in-lake shore"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:147
+#: of pygmt.src.coast.coast:139
 msgid "``4``: Lake-in-island-in-lake shore"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:151
+#: of pygmt.src.coast.coast:143
 msgid "``shorelines=True``: Draw all shoreline levels with default pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:152
+#: of pygmt.src.coast.coast:144
 msgid ""
 "``shorelines=\"0.5p,blue\"``: Draw all shoreline levels with a 0.5-point "
 "blue pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:154
+#: of pygmt.src.coast.coast:146
 msgid ""
 "``shorelines=\"1/0.5p,black\"``: Draw only coastlines with a 0.5-point black "
 "pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:156
+#: of pygmt.src.coast.coast:148
 msgid ""
 "``shorelines=[\"1/0.8p,black\", \"2/0.4p,blue\"]``: Draw coastlines with a "
 "0.8-point black pen and lakeshores with a 0.4-point blue pen."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:158
+#: of pygmt.src.coast.coast:150
 msgid ""
 "*code1,code2,…*\\ [**+g**\\ *fill*\\ ][**+p**\\ *pen*\\ ][**+z**]. Select "
 "painting country polygons from the `Digital Chart of the World <https://"
@@ -541,14 +520,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:171
+#: of pygmt.src.coast.coast:163
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:173
+#: of pygmt.src.coast.coast:165
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -556,7 +535,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:179
+#: of pygmt.src.coast.coast:171
 msgid ""
 "Set frame and axes attributes for the plot. It can be a bool, ``\"none\"``, "
 "a :class:`pygmt.params.Frame` or :class:`pygmt.params.Axis` object. Raw GMT "
@@ -570,12 +549,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:188
+#: of pygmt.src.coast.coast:180
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:191
+#: of pygmt.src.coast.coast:183
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode.  - ``True`` to advance to the next panel in "
@@ -586,36 +565,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:191
+#: of pygmt.src.coast.coast:183
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:194
+#: of pygmt.src.coast.coast:186
 msgid "``True`` to advance to the next panel in the selected order."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:195
+#: of pygmt.src.coast.coast:187
 msgid "*index* to specify the index of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:196
+#: of pygmt.src.coast.coast:188
 msgid "(*row*, *col*) to specify the row and column of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:198
+#: of pygmt.src.coast.coast:190
 msgid ""
 "The panel order is determined by the :meth:`Figure.subplot` method. *row*, "
 "*col* and *index* all start at 0."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:201
+#: of pygmt.src.coast.coast:193
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint.  "
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
@@ -634,34 +613,34 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:201
+#: of pygmt.src.coast.coast:193
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:203
+#: of pygmt.src.coast.coast:195
 msgid ""
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
 "(*azimuth*, *elevation*), or (*azimuth*, *elevation*, *zlevel*)."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:206
+#: of pygmt.src.coast.coast:198
 msgid ""
 "*azimuth*: Azimuth angle of the viewpoint in degrees [Default is 180, i.e., "
 "looking from south to north]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:208
+#: of pygmt.src.coast.coast:200
 msgid ""
 "*elevation*: Elevation angle of the viewpoint above the horizon [Default is "
 "90, i.e., looking straight down at nadir]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:210
+#: of pygmt.src.coast.coast:202
 msgid ""
 "*zlevel*: Z-level at which 2-D elements (e.g., the plot frame) are drawn. "
 "Only applied when used together with ``zsize`` or ``zscale``. [Default is at "
@@ -669,7 +648,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:214
+#: of pygmt.src.coast.coast:206
 msgid ""
 "Alternatively, set ``perspective=True`` to reuse the perspective setting "
 "from the previous plotting method, or pass a string following the full GMT "
@@ -679,12 +658,29 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
-#: of pygmt.src.coast.coast:219
+#: of pygmt.src.coast.coast:211
 msgid ""
 "Set transparency level, in [0-100] percent range [Default is ``0``, i.e., "
 "opaque]. Only visible when PDF or raster format output is selected. Only the "
 "PNG format selection adds a transparency layer in the image (for further "
 "processing)."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
+#: of pygmt.src.coast.coast:0
+msgid "Deprecated Parameters"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
+#: of pygmt.src.coast.coast:218
+msgid "**map_scale** -- Draw a map scale bar on the plot."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring
+#: of pygmt.src.coast.coast:222
+msgid ""
+"Use :meth:`pygmt.Figure.scalebar` instead. This parameter is maintained for "
+"backward compatibility and accepts raw GMT CLI strings for the ``-L`` option."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/coast.py:docstring

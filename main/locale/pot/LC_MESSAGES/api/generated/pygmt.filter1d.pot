@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -67,7 +67,8 @@ msgstr ""
 msgid "V = verbose"
 msgstr ""
 
-#: ../../../api/generated/pygmt.filter1d.rst:0
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/filter1d.py:docstring
+#: of pygmt.src.filter1d.filter1d:0
 msgid "Parameters"
 msgstr ""
 
@@ -268,7 +269,8 @@ msgstr ""
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
-#: ../../../api/generated/pygmt.filter1d.rst:0
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/filter1d.py:docstring
+#: of pygmt.src.filter1d.filter1d:0
 msgid "Return type"
 msgstr ""
 
@@ -280,7 +282,8 @@ msgid ""
 "\\:sphinx\\_autodoc\\_typehints\\_constant\\:\\`None\\``"
 msgstr ""
 
-#: ../../../api/generated/pygmt.filter1d.rst:0
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/filter1d.py:docstring
+#: of pygmt.src.filter1d.filter1d:0
 msgid "Returns"
 msgstr ""
 
@@ -310,6 +313,19 @@ msgstr ""
 msgid ""
 ":class:`pandas.DataFrame` or :class:`numpy.ndarray` if ``outfile`` is not "
 "set (depends on ``output_type``)"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/filter1d.py:docstring
+#: of pygmt.src.filter1d.filter1d:101
+msgid "Examples"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/filter1d.py:docstring
+#: of pygmt.src.filter1d.filter1d:102
+msgid ""
+"Apply a Gaussian filter to smooth a noisy time series. The input contains "
+"time values in the first column and observations in the second column. "
+"Setting ``end=True`` retains the endpoints."
 msgstr ""
 
 #: ../../../api/generated/pygmt.filter1d.rst:11

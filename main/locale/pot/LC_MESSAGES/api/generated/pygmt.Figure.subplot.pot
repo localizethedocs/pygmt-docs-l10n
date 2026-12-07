@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -316,27 +316,7 @@ msgid "Font for the subplot tag [Default to ``\"20p,Helvetica,black\"``]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:85
-msgid ""
-"Specify automatic tag of each subplot.  .. deprecated:: 0.19.0     Use the "
-"parameters ``tag``, ``tag_position``, ``tag_box``,    ``tag_number_style``, "
-"``tag_orientation``, and ``tag_font`` instead."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:85
-msgid "Specify automatic tag of each subplot."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:89
-msgid ""
-"Use the parameters ``tag``, ``tag_position``, ``tag_box``, "
-"``tag_number_style``, ``tag_orientation``, and ``tag_font`` instead."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:91
+#: of pygmt.src.subplot.subplot:84
 msgid ""
 "[*side*]\\ *clearance*. Reserve a space of dimension *clearance* between the "
 "margin and the subplot on the specified side, using *side* values from "
@@ -350,7 +330,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:104
+#: of pygmt.src.subplot.subplot:97
 msgid ""
 "Margin space that is added between neighboring subplots (i.e., the interior "
 "margins) in addition to the automatic space added for tick marks, "
@@ -366,7 +346,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:104
+#: of pygmt.src.subplot.subplot:97
 msgid ""
 "Margin space that is added between neighboring subplots (i.e., the interior "
 "margins) in addition to the automatic space added for tick marks, "
@@ -374,26 +354,26 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:108
+#: of pygmt.src.subplot.subplot:101
 msgid "a single value (for same margin on all sides). E.g. ``\"5c\"``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:109
+#: of pygmt.src.subplot.subplot:102
 msgid ""
 "a pair of values (for separate horizontal and vertical margins). E.g., "
 "``(\"5c\", \"3c\")``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:111
+#: of pygmt.src.subplot.subplot:104
 msgid ""
 "a set of four values (for separate left, right, bottom, and top margins). "
 "E.g., ``(\"1c\", \"2c\", \"3c\", \"4c\")``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:114
+#: of pygmt.src.subplot.subplot:107
 msgid ""
 "The actual gap created is always a sum of the margins for the two opposing "
 "sides (e.g., east plus west or south plus north margins) [Default is half "
@@ -402,7 +382,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:117
+#: of pygmt.src.subplot.subplot:110
 msgid ""
 "Set subplot layout for shared x-axes. Use when all subplots in a column "
 "share a common *x*-range. If ``sharex=True``, the first (i.e., **t**\\ op) "
@@ -415,7 +395,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:127
+#: of pygmt.src.subplot.subplot:120
 msgid ""
 "Set subplot layout for shared y-axes. Use when all subplots in a row share a "
 "common *y*-range. If ``sharey=True``, the first (i.e., **l**\\ eft) and the "
@@ -433,7 +413,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:127
+#: of pygmt.src.subplot.subplot:120
 msgid ""
 "Set subplot layout for shared y-axes. Use when all subplots in a row share a "
 "common *y*-range. If ``sharey=True``, the first (i.e., **l**\\ eft) and the "
@@ -447,26 +427,26 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:137
+#: of pygmt.src.subplot.subplot:130
 msgid "Notes for ``sharex``/``sharey``:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:139
+#: of pygmt.src.subplot.subplot:132
 msgid ""
 "Labels and titles that depends on which row or column are specified as usual "
 "via a subplot's own ``frame`` setting."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:141
+#: of pygmt.src.subplot.subplot:134
 msgid ""
 "Append **+w** to the ``figsize`` or ``subsize`` parameter to draw horizontal "
 "and vertical lines between interior panels using selected pen [no lines]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:146
+#: of pygmt.src.subplot.subplot:139
 msgid ""
 "Set the overarching heading of the entire figure [Default is no heading]. "
 "Font is determined by :gmt-term:`FONT_HEADING`. Individual subplot can have "
@@ -474,14 +454,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:150
+#: of pygmt.src.subplot.subplot:143
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:152
+#: of pygmt.src.subplot.subplot:145
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -489,7 +469,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:157
+#: of pygmt.src.subplot.subplot:150
 msgid ""
 "Set frame and axes attributes for the plot. It can be a bool, ``\"none\"``, "
 "a :class:`pygmt.params.Frame` or :class:`pygmt.params.Axis` object. Raw GMT "
@@ -503,8 +483,25 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
-#: of pygmt.src.subplot.subplot:166
+#: of pygmt.src.subplot.subplot:159
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
+#: of pygmt.src.subplot.subplot:0
+msgid "Deprecated Parameters"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
+#: of pygmt.src.subplot.subplot:162
+msgid "**autolabel** -- Specify automatic tag of each subplot."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring
+#: of pygmt.src.subplot.subplot:166
+msgid ""
+"Use the parameters ``tag``, ``tag_position``, ``tag_box``, "
+"``tag_number_style``, ``tag_orientation``, and ``tag_font`` instead."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/subplot.py:docstring

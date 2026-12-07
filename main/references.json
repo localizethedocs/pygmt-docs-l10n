@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-30 17:20:42 +0800",
-      "hash" : "317858e40448c24dcdae63df5d3daefb014982b0",
-      "title" : "Fix a few broken links (#5002)"
+      "date" : "2026-12-08 00:26:16 +0800",
+      "hash" : "992643056d8f0cf5d59f34ec43e521122ced6d81",
+      "title" : "Bump to sphinx>=7.2 and sphinx-design>=0.8.0 and adopt the new sphinx-design syntax (#5011)"
     }
   },
   "type" : "branch",
