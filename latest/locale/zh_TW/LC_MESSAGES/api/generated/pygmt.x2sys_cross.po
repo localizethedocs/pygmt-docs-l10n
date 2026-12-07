@@ -46,7 +46,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/x2sys_cross.py:docstring
 #: of pygmt.src.x2sys_cross.x2sys_cross:13
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/x2sys_cross.py:docstring
 #: of pygmt.src.x2sys_cross.x2sys_cross:18

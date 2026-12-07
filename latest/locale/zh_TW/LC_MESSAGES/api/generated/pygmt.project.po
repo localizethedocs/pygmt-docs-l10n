@@ -137,7 +137,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/project.py:docstring
 #: of pygmt.src.project.project:64
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/project.py:docstring
 #: of pygmt.src.project.project:69

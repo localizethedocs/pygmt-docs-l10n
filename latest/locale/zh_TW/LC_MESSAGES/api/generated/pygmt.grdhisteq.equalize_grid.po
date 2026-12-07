@@ -43,7 +43,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/grdhisteq.py:docstring
 #: of pygmt.src.grdhisteq.grdhisteq.equalize_grid:11
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/grdhisteq.py:docstring
 #: of pygmt.src.grdhisteq.grdhisteq.equalize_grid:16

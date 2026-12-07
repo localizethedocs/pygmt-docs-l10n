@@ -229,7 +229,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/meca.py:docstring
 #: of pygmt.src.meca.meca:51
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/meca.py:docstring
 #: of pygmt.src.meca.meca:56

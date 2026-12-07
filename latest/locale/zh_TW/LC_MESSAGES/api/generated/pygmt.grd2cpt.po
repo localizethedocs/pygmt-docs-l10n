@@ -87,7 +87,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/grd2cpt.py:docstring
 #: of pygmt.src.grd2cpt.grd2cpt:43
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/grd2cpt.py:docstring
 #: of pygmt.src.grd2cpt.grd2cpt:48

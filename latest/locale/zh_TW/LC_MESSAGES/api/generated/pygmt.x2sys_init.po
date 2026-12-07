@@ -52,7 +52,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/x2sys_init.py:docstring
 #: of pygmt.src.x2sys_init.x2sys_init:15
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/x2sys_init.py:docstring
 #: of pygmt.src.x2sys_init.x2sys_init:20

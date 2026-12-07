@@ -42,7 +42,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/inset.py:docstring
 #: of pygmt.src.inset.inset:10
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/inset.py:docstring
 #: of pygmt.src.inset.inset:15

@@ -45,7 +45,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/filter1d.py:docstring
 #: of pygmt.src.filter1d.filter1d:13
 msgid "**Aliases:**"
-msgstr "**別名：**"
+msgstr ""
 
 #: ../../../../../../.conda/lib/python3.14/site-packages/pygmt/src/filter1d.py:docstring
 #: of pygmt.src.filter1d.filter1d:18
