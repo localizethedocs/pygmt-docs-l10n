@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -57,61 +57,66 @@ msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:24
-msgid "n = interpolation"
+msgid "j = distcalc"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:25
-msgid "C = center"
+msgid "n = interpolation"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:26
-msgid "D = spacing"
+msgid "C = center"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:27
-msgid "E = dpi"
+msgid "D = spacing"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:28
-msgid "F = scaling"
+msgid "E = dpi"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:29
-msgid "G = outgrid"
+msgid "F = scaling"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:30
-msgid "I = inverse"
+msgid "G = outgrid"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:31
-msgid "J = projection"
+msgid "I = inverse"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:32
-msgid "M = unit"
+msgid "J = projection"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:33
-msgid "R = region"
+msgid "M = unit"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:34
-msgid "V = verbose"
+msgid "R = region"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
 #: of pygmt.src.grdproject.grdproject:35
+msgid "V = verbose"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
+#: of pygmt.src.grdproject.grdproject:36
 msgid "r = registration"
 msgstr ""
 
@@ -121,7 +126,7 @@ msgid "Parameters"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:38
+#: of pygmt.src.grdproject.grdproject:39
 msgid ""
 "Name of the input grid file or the grid loaded as "
 "a :class:`xarray.DataArray` object.  For reading a specific grid file format "
@@ -130,21 +135,21 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:38
+#: of pygmt.src.grdproject.grdproject:39
 msgid ""
 "Name of the input grid file or the grid loaded as "
 "a :class:`xarray.DataArray` object."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:41
+#: of pygmt.src.grdproject.grdproject:42
 msgid ""
 "For reading a specific grid file format or applying basic data operations, "
 "see :gmt-docs:`gmt.html#grd-inout-full` for the available modifiers."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:44
+#: of pygmt.src.grdproject.grdproject:45
 msgid ""
 "Name of the output netCDF grid file. If not specified, will return "
 "an :class:`xarray.DataArray` object. For writing a specific grid file format "
@@ -153,7 +158,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:49
+#: of pygmt.src.grdproject.grdproject:50
 msgid ""
 "If ``True``, let the projected coordinates be relative to the projection "
 "center [Default is relative to the lower left corner]. Optionally, set "
@@ -164,7 +169,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:54
+#: of pygmt.src.grdproject.grdproject:55
 msgid ""
 "*x_inc*\\ [**+e**\\|\\ **n**][/\\ *y_inc*\\ [**+e**\\|\\ **n**]]. *x_inc* "
 "[and optionally *y_inc*] is the grid spacing.  - **Geographical (degrees) "
@@ -192,14 +197,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:54
+#: of pygmt.src.grdproject.grdproject:55
 msgid ""
 "*x_inc*\\ [**+e**\\|\\ **n**][/\\ *y_inc*\\ [**+e**\\|\\ **n**]]. *x_inc* "
 "[and optionally *y_inc*] is the grid spacing."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:57
+#: of pygmt.src.grdproject.grdproject:58
 msgid ""
 "**Geographical (degrees) coordinates**: Optionally, append an increment "
 "unit. Choose among **m** to indicate arc-minutes or **s** to indicate arc-"
@@ -213,7 +218,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:68
+#: of pygmt.src.grdproject.grdproject:69
 msgid ""
 "**All coordinates**: If **+e** is appended then the corresponding max *x* "
 "(*east*) or *y* (*north*) may be slightly adjusted to fit exactly the given "
@@ -228,7 +233,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:80
+#: of pygmt.src.grdproject.grdproject:81
 msgid ""
 "**Note**: If ``region=grdfile`` is used then the grid spacing and the "
 "registration have already been initialized; use ``spacing`` and "
@@ -236,19 +241,19 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:85
+#: of pygmt.src.grdproject.grdproject:86
 msgid "Set the resolution for the new grid in dots per inch."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:87
+#: of pygmt.src.grdproject.grdproject:88
 msgid ""
 "When set to ``True``, do the inverse transformation, from rectangular to "
 "geographical [Default is ``False``]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:90
+#: of pygmt.src.grdproject.grdproject:91
 msgid ""
 "Set the projected measure unit. Valid values are **c**, **i**, and **p**. "
 "[Default is set by :gmt-term:`PROJ_LENGTH_UNIT`]. Cannot be used with "
@@ -256,7 +261,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:94
+#: of pygmt.src.grdproject.grdproject:95
 msgid ""
 "Force 1:1 scaling, i.e., output (or input, see ``inverse``) data are in "
 "actual projected meters. To specify other units, set it to one of the "
@@ -267,14 +272,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:101
+#: of pygmt.src.grdproject.grdproject:102
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:103
+#: of pygmt.src.grdproject.grdproject:104
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -282,12 +287,19 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:107
+#: of pygmt.src.grdproject.grdproject:108
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:109
+#: of pygmt.src.grdproject.grdproject:110
+msgid ""
+"Determine how spherical distances are calculated [:term:`Full usage "
+"<distcalc>`]."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
+#: of pygmt.src.grdproject.grdproject:113
 msgid ""
 "[**b**\\|\\ **c**\\|\\ **l**\\|\\ **n**][**+a**][**+b**\\ *BC*][**+c**]"
 "[**+t**\\ *threshold*]. Select interpolation mode for grids. You can select "
@@ -296,7 +308,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:109
+#: of pygmt.src.grdproject.grdproject:113
 msgid ""
 "[**b**\\|\\ **c**\\|\\ **l**\\|\\ **n**][**+a**][**+b**\\ *BC*][**+c**]"
 "[**+t**\\ *threshold*]. Select interpolation mode for grids. You can select "
@@ -304,27 +316,27 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:112
+#: of pygmt.src.grdproject.grdproject:116
 msgid "**b** for B-spline"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:113
+#: of pygmt.src.grdproject.grdproject:117
 msgid "**c** for bicubic [Default]"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:114
+#: of pygmt.src.grdproject.grdproject:118
 msgid "**l** for bilinear"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:115
+#: of pygmt.src.grdproject.grdproject:119
 msgid "**n** for nearest-neighbor"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:118
+#: of pygmt.src.grdproject.grdproject:122
 msgid ""
 "Select gridline or pixel node registration. Valid values are "
 "``\"gridline\"``, ``\"pixel\"``, and bool. GMT default is gridline "
@@ -337,7 +349,7 @@ msgid "Return type"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:122
+#: of pygmt.src.grdproject.grdproject:126
 msgid ""
 ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
 "\\`\\~xarray.core.dataarray.DataArray\\` \\| "
@@ -350,7 +362,7 @@ msgid "Returns"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:123
+#: of pygmt.src.grdproject.grdproject:127
 msgid ""
 "*ret* -- Return type depends on whether the ``outgrid`` parameter is set:  "
 "- :class:`xarray.DataArray` if ``outgrid`` is not set - ``None`` if "
@@ -359,25 +371,25 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:123
+#: of pygmt.src.grdproject.grdproject:127
 msgid ""
 "*ret* -- Return type depends on whether the ``outgrid`` parameter is set:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:125
+#: of pygmt.src.grdproject.grdproject:129
 msgid ":class:`xarray.DataArray` if ``outgrid`` is not set"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:126
+#: of pygmt.src.grdproject.grdproject:130
 msgid ""
 "``None`` if ``outgrid`` is set (grid output will be stored in the file set "
 "by ``outgrid``)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdproject.py:docstring
-#: of pygmt.src.grdproject.grdproject:130
+#: of pygmt.src.grdproject.grdproject:134
 msgid "Examples"
 msgstr ""
 

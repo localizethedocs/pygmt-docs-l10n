@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -107,12 +107,13 @@ msgid ""
 "an ASCII data table, a 2-D :class:`numpy.ndarray`, "
 "a :class:`pandas.DataFrame`, an :class:`xarray.Dataset` made up of 1-"
 "D :class:`xarray.DataArray` data variables, or "
-"a :class:`geopandas.GeoDataFrame` containing the tabular data."
+"a :class:`geopandas.GeoDataFrame` containing the tabular data. Must not be "
+"combined with ``voronoi``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
 #: of pygmt.src.sphdistance.sphdistance:33
-msgid "Arrays of x and y coordinates."
+msgid "Arrays of x and y coordinates. Must not be combined with ``voronoi``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
@@ -278,12 +279,14 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
 #: of pygmt.src.sphdistance.sphdistance:102
 msgid ""
-"Append the name of a file with pre-calculated Voronoi polygons [Default "
-"performs the Voronoi construction on input data]."
+"File with precomputed Voronoi polygons, such as the output of :gmt-"
+"docs:`sphtriangulate.html` with ``-Qv``. By default, Voronoi polygons are "
+"constructed from the input coordinates. Must not be combined with ``data``, "
+"``x``, or ``y``, because input data is ignored when this parameter is set."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:105
+#: of pygmt.src.sphdistance.sphdistance:108
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -291,7 +294,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:109
+#: of pygmt.src.sphdistance.sphdistance:112
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
@@ -301,7 +304,7 @@ msgid "Return type"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:112
+#: of pygmt.src.sphdistance.sphdistance:115
 msgid ""
 ":sphinx_autodoc_typehints_type:`\\:py\\:class\\:"
 "\\`\\~xarray.core.dataarray.DataArray\\` \\| "
@@ -314,7 +317,7 @@ msgid "Returns"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:113
+#: of pygmt.src.sphdistance.sphdistance:116
 msgid ""
 "*ret* -- Return type depends on whether the ``outgrid`` parameter is set:  "
 "- :class:`xarray.DataArray` if ``outgrid`` is not set - None if ``outgrid`` "
@@ -322,25 +325,25 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:113
+#: of pygmt.src.sphdistance.sphdistance:116
 msgid ""
 "*ret* -- Return type depends on whether the ``outgrid`` parameter is set:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:115
+#: of pygmt.src.sphdistance.sphdistance:118
 msgid ":class:`xarray.DataArray` if ``outgrid`` is not set"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:116
+#: of pygmt.src.sphdistance.sphdistance:119
 msgid ""
 "None if ``outgrid`` is set (grid output will be stored in file set by "
 "``outgrid``)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/sphdistance.py:docstring
-#: of pygmt.src.sphdistance.sphdistance:120
+#: of pygmt.src.sphdistance.sphdistance:123
 msgid "Examples"
 msgstr ""
 

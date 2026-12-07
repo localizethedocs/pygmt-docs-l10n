@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 16:40+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,18 +31,18 @@ msgstr ""
 
 #: ../../../citing.md:7
 msgid ""
-"It is also strongly recommended to cite the [GMT 6 paper](https://doi."
-"org/10.1029/2019GC008515) (which PyGMT wraps around). Note that some modules "
+"It is also strongly recommended to cite the [GMT 6 paper](https://doi.org/"
+"10.1029/2019GC008515) (which PyGMT wraps around). Note that some modules "
 "like `dimfilter`, `surface`, and `x2sys` also have their dedicated "
-"citations. Further information for all these can be found at <https://www."
-"generic-mapping-tools.org/cite>."
+"citations. Further information for all these can be found at <https://"
+"www.generic-mapping-tools.org/cite>."
 msgstr ""
 
-#: ../../../citing.md:12
+#: ../../../citing.md:14
 msgid "The BibTeX entry for the PyGMT paper is:"
 msgstr ""
 
-#: ../../../citing.md:13
+#: ../../../citing.md:15
 msgid ""
 "@article{pygmt_2026_2026GC013105,\n"
 "  author       = {Tian, Dongdong and\n"
@@ -65,13 +65,13 @@ msgid ""
 "}\n"
 msgstr ""
 
-#: ../../../citing.md:33
+#: ../../../citing.md:35
 msgid ""
 "The BibTeX entry for the latest Zenodo archive, i.e., release 0.19.0, of the "
 "PyGMT software is:"
 msgstr ""
 
-#: ../../../citing.md:34
+#: ../../../citing.md:36
 msgid ""
 "@software{pygmt_2026_19398871,\n"
 "  author       = {Tian, Dongdong and\n"
@@ -104,9 +104,9 @@ msgid ""
 "}\n"
 msgstr ""
 
-#: ../../../citing.md:64
+#: ../../../citing.md:66
 msgid ""
-"To cite a specific version of PyGMT, go to the [Zenodo archive](https://doi."
-"org/10.5281/zenodo.3781524), select the specific version, and use the "
+"To cite a specific version of PyGMT, go to the [Zenodo archive](https://"
+"doi.org/10.5281/zenodo.3781524), select the specific version, and use the "
 "\"Export to BibTeX\" function there."
 msgstr ""

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -278,7 +278,7 @@ msgstr ""
 #: of pygmt.src.makecpt.makecpt:132
 msgid ""
 "Force a continuous CPT when building from a list of colors and a list of z-"
-"values [Default is False, i.e. discrete CPT]."
+"values [Default is ``False``, i.e. discrete CPT]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/makecpt.py:docstring

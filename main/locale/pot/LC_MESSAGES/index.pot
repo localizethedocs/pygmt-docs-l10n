@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,23 +17,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../../index.md:171
+#: ../../../index.md:27 ../../../index.md:165
 msgid "Getting Started"
 msgstr ""
 
-#: ../../../index.md:180
+#: ../../../index.md:42 ../../../index.md:174
 msgid "Project Overview"
 msgstr ""
 
-#: ../../../index.md:191
+#: ../../../index.md:67 ../../../index.md:185
 msgid "User Guide"
 msgstr ""
 
-#: ../../../index.md:202
+#: ../../../index.md:92 ../../../index.md:196
 msgid "Reference Guide"
 msgstr ""
 
-#: ../../../index.md:213
+#: ../../../index.md:117 ../../../index.md:207
 msgid "Development"
 msgstr ""
 
@@ -70,42 +70,22 @@ msgstr ""
 msgid "<!-- Set up grid -->\n"
 msgstr ""
 
-#: ../../../index.md:29
-msgid "{octicon}`rocket;2.5em;sd-text-info` **Getting Started**"
+#: ../../../index.md:137
+msgid "Getting Help"
 msgstr ""
 
-#: ../../../index.md:45
-msgid "{octicon}`globe;2.5em;sd-text-info` **Project Overview**"
-msgstr ""
-
-#: ../../../index.md:71
-msgid "{octicon}`mortar-board;2.5em;sd-text-info` **User Guide**"
-msgstr ""
-
-#: ../../../index.md:97
-msgid "{octicon}`book;2.5em;sd-text-info` **Reference Guide**"
-msgstr ""
-
-#: ../../../index.md:123
-msgid "{octicon}`terminal;2.5em;sd-text-info` **Development**"
-msgstr ""
-
-#: ../../../index.md:144
-msgid "{octicon}`light-bulb;2.5em;sd-text-info` **Getting Help**"
-msgstr ""
-
-#: ../../../index.md:149
+#: ../../../index.md:143
 msgid "GMT Forum"
 msgstr ""
 
-#: ../../../index.md:155
+#: ../../../index.md:149
 msgid "Bug Report (GitHub)"
 msgstr ""
 
-#: ../../../index.md:161
+#: ../../../index.md:155
 msgid "Code of Conduct"
 msgstr ""
 
-#: ../../../index.md:169
+#: ../../../index.md:163
 msgid "<!-- Set up sidebar -->\n"
 msgstr ""

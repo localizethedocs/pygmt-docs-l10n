@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -242,43 +242,12 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
 #: of pygmt.src.image.image:83
 msgid ""
-"[*color*][**+b**\\|\\ **f**\\|\\ **t**]. Change certain pixel values to "
-"another color or make them transparent. For 1-bit images you can specify an "
-"alternate *color* for the background (**+b**) or the foreground (**+f**) "
-"pixels, or give no color to make those pixels transparent. Alternatively, "
-"for color images you can select a single *color* that should be made "
-"transparent instead (**+t**). Pass a list to specify multiple settings.  .. "
-"deprecated:: 0.20.0      Use ``bgcolor``, ``fgcolor``, or "
-"``transparent_color`` instead. Will be     removed in 0.24.0."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:83
-msgid ""
-"[*color*][**+b**\\|\\ **f**\\|\\ **t**]. Change certain pixel values to "
-"another color or make them transparent. For 1-bit images you can specify an "
-"alternate *color* for the background (**+b**) or the foreground (**+f**) "
-"pixels, or give no color to make those pixels transparent. Alternatively, "
-"for color images you can select a single *color* that should be made "
-"transparent instead (**+t**). Pass a list to specify multiple settings."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:92
-msgid ""
-"Use ``bgcolor``, ``fgcolor``, or ``transparent_color`` instead. Will be "
-"removed in 0.24.0."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:95
-msgid ""
 "Convert color image to monochrome grayshades using the (television) YIQ-"
 "transformation."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:98
+#: of pygmt.src.image.image:86
 msgid ""
 "Invert 1-bit image before plotting, i.e., black pixels (on) become white "
 "(off) and vice versa. Ignored if used with color images.  **Note**: There "
@@ -288,14 +257,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:98
+#: of pygmt.src.image.image:86
 msgid ""
 "Invert 1-bit image before plotting, i.e., black pixels (on) become white "
 "(off) and vice versa. Ignored if used with color images."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:101
+#: of pygmt.src.image.image:89
 msgid ""
 "**Note**: There was an upstream GMT bug, so this feature may not work "
 "correctly for some 1-bit images for GMT<=6.6.0. See `PR #8837 <https://"
@@ -303,14 +272,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:105
+#: of pygmt.src.image.image:93
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:107
+#: of pygmt.src.image.image:95
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -318,7 +287,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:112
+#: of pygmt.src.image.image:100
 msgid ""
 "Set frame and axes attributes for the plot. It can be a bool, ``\"none\"``, "
 "a :class:`pygmt.params.Frame` or :class:`pygmt.params.Axis` object. Raw GMT "
@@ -332,12 +301,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:121
+#: of pygmt.src.image.image:109
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:124
+#: of pygmt.src.image.image:112
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode.  - ``True`` to advance to the next panel in "
@@ -348,36 +317,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:124
+#: of pygmt.src.image.image:112
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:127
+#: of pygmt.src.image.image:115
 msgid "``True`` to advance to the next panel in the selected order."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:128
+#: of pygmt.src.image.image:116
 msgid "*index* to specify the index of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:129
+#: of pygmt.src.image.image:117
 msgid "(*row*, *col*) to specify the row and column of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:131
+#: of pygmt.src.image.image:119
 msgid ""
 "The panel order is determined by the :meth:`Figure.subplot` method. *row*, "
 "*col* and *index* all start at 0."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:134
+#: of pygmt.src.image.image:122
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint.  "
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
@@ -396,34 +365,34 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:134
+#: of pygmt.src.image.image:122
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:136
+#: of pygmt.src.image.image:124
 msgid ""
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
 "(*azimuth*, *elevation*), or (*azimuth*, *elevation*, *zlevel*)."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:139
+#: of pygmt.src.image.image:127
 msgid ""
 "*azimuth*: Azimuth angle of the viewpoint in degrees [Default is 180, i.e., "
 "looking from south to north]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:141
+#: of pygmt.src.image.image:129
 msgid ""
 "*elevation*: Elevation angle of the viewpoint above the horizon [Default is "
 "90, i.e., looking straight down at nadir]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:143
+#: of pygmt.src.image.image:131
 msgid ""
 "*zlevel*: Z-level at which 2-D elements (e.g., the plot frame) are drawn. "
 "Only applied when used together with ``zsize`` or ``zscale``. [Default is at "
@@ -431,7 +400,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:147
+#: of pygmt.src.image.image:135
 msgid ""
 "Alternatively, set ``perspective=True`` to reuse the perspective setting "
 "from the previous plotting method, or pass a string following the full GMT "
@@ -441,12 +410,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
-#: of pygmt.src.image.image:152
+#: of pygmt.src.image.image:140
 msgid ""
 "Set transparency level, in [0-100] percent range [Default is ``0``, i.e., "
 "opaque]. Only visible when PDF or raster format output is selected. Only the "
 "PNG format selection adds a transparency layer in the image (for further "
 "processing)."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
+#: of pygmt.src.image.image:0
+msgid "Deprecated Parameters"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
+#: of pygmt.src.image.image:147
+msgid ""
+"**bitcolor** -- [*color*][**+b**\\|\\ **f**\\|\\ **t**]. Change certain "
+"pixel values to another color or make them transparent. For 1-bit images you "
+"can specify an alternate *color* for the background (**+b**) or the "
+"foreground (**+f**) pixels, or give no color to make those pixels "
+"transparent. Alternatively, for color images you can select a single *color* "
+"that should be made transparent instead (**+t**). Pass a list to specify "
+"multiple settings."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring
+#: of pygmt.src.image.image:156
+msgid ""
+"Use ``bgcolor``, ``fgcolor``, or ``transparent_color`` instead. Will be "
+"removed in 0.24.0."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/image.py:docstring

@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2017-2026, The PyGMT Developers
+# This file is distributed under the same license as the PyGMT package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PyGMT main\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../../api/generated/pygmt.clib.Session.set_comment.rst:2
+msgid "pygmt.clib.Session.set\\_comment"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:1
+msgid "Set a text comment on a GMT data container."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:3
+msgid "Wraps ``GMT_Set_Comment`` for text strings."
+msgstr ""
+
+#: ../../../api/generated/pygmt.clib.Session.set_comment.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:6
+msgid "The GMT data family name, such as ``\"GMT_IS_DATASET\"``."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:8
+msgid ""
+"Use ``\"GMT_COMMENT_IS_TEXT\"`` to append a table header or "
+"``\"GMT_COMMENT_IS_RESET\"`` to replace the table headers."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:11
+msgid "UTF-8 encodable text without embedded null characters."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:13
+msgid ""
+"Pointer to a live container of the given family in the current GMT session."
+msgstr ""
+
+#: ../../../api/generated/pygmt.clib.Session.set_comment.rst:0
+msgid "Raises"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:15
+msgid "If the family, mode, or comment is invalid."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:16
+msgid "If the GMT API function returns a non-zero status code."
+msgstr ""
+
+#: ../../../api/generated/pygmt.clib.Session.set_comment.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
+#: of pygmt.clib.session.Session.set_comment:18
+msgid ""
+":sphinx_autodoc_typehints_type:`\\:sphinx\\_autodoc\\_typehints\\_constant\\:"
+"\\`None\\``"
+msgstr ""
+
+#: ../../../api/generated/pygmt.clib.Session.set_comment.rst:11
+msgid "<div style='clear:both'></div>"
+msgstr ""

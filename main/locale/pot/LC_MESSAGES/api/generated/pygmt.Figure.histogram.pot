@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -353,11 +353,11 @@ msgstr ""
 msgid ""
 "File name of a CPT file or a series of comma-separated colors (e.g., "
 "*color1*,\\ *color2*,\\ *color3*) to build a linear continuous CPT from "
-"those colors automatically.  .. note::      For GMT <= 6.7.0, directly using "
-"the master CPTs provided by GMT is not      supported. "
-"Use :func:`Figure.makecpt` to set up an appropriate CPT and set      "
-"``cmap=True``, or pass the filename (with extension) of a CPT "
-"previously      generated and saved via :func:`Figure.makecpt` to ``cmap``."
+"those colors automatically.  .. note::     For GMT <= 6.7.0, directly using "
+"the master CPTs provided by GMT is not     supported. "
+"Use :func:`Figure.makecpt` to set up an appropriate CPT and set     "
+"``cmap=True``, or pass the filename (with extension) of a CPT previously     "
+"generated and saved via :func:`Figure.makecpt` to ``cmap``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
@@ -369,7 +369,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:88
+#: of pygmt.src.histogram.histogram:89
 msgid ""
 "For GMT <= 6.7.0, directly using the master CPTs provided by GMT is not "
 "supported. Use :func:`Figure.makecpt` to set up an appropriate CPT and set "
@@ -378,7 +378,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:94
+#: of pygmt.src.histogram.histogram:95
 msgid ""
 "If ``True``, annotate each bar with the value it represents. The remaining "
 "``annot_*`` parameters control how the annotations look and are ignored if "
@@ -386,33 +386,33 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:98
+#: of pygmt.src.histogram.histogram:99
 msgid ""
 "Position of the annotations relative to the bars. Valid values are "
 "``\"start\"`` and ``\"end\"``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:101
+#: of pygmt.src.histogram.histogram:102
 msgid "Font of the annotations [Default is :gmt-term:`FONT_ANNOT_PRIMARY`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:103
+#: of pygmt.src.histogram.histogram:104
 msgid ""
 "Offset between a bar and its annotation, with an optional :ref:`dimension "
 "unit <dimension-units>` [Default is ``\"6p\"``]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:106
+#: of pygmt.src.histogram.histogram:107
 msgid ""
 "Orientation of the annotations. Valid values are ``\"horizontal\"`` and "
 "``\"vertical\"``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:109
+#: of pygmt.src.histogram.histogram:110
 msgid ""
 "Use an alternative histogram bar width than the default set via ``series``. "
 "Give either an alternative width in data units, or the user may append "
@@ -420,7 +420,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:113
+#: of pygmt.src.histogram.histogram:114
 msgid ""
 "Shift all bars along the axis by a constant value. It may be given in data "
 "units of plot dimension units by appending the relevant unit. Requires "
@@ -428,14 +428,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:116
+#: of pygmt.src.histogram.histogram:117
 msgid ""
 "Center bin on each value specified via ``series`` [Default uses the values "
 "to define the left edge of each bin]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:119
+#: of pygmt.src.histogram.histogram:120
 msgid ""
 "Handle values that fall outside the range set by ``series``. By default, "
 "these values are ignored. Valid values are:  - ``\"first\"``: only include "
@@ -445,43 +445,43 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:119
+#: of pygmt.src.histogram.histogram:120
 msgid ""
 "Handle values that fall outside the range set by ``series``. By default, "
 "these values are ignored. Valid values are:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:122
+#: of pygmt.src.histogram.histogram:123
 msgid "``\"first\"``: only include values below first bin into the first bin"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:123
+#: of pygmt.src.histogram.histogram:124
 msgid "``\"last\"``: only include values above the last bin into that last bin"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:124
+#: of pygmt.src.histogram.histogram:125
 msgid "``\"both\"``: include values into the first or last bins"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:126
+#: of pygmt.src.histogram.histogram:127
 msgid ""
 "Pass ``True`` to draw a cumulative histogram, or set it to ``\"reverse\"`` "
 "to draw a reverse cumulative histogram instead."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:129
+#: of pygmt.src.histogram.histogram:130
 msgid ""
 "Draw a stairs-step diagram which does not include the internal bars of the "
 "default histogram."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:132
+#: of pygmt.src.histogram.histogram:133
 msgid ""
 "Plot the histogram horizontally from x = 0 [Default is vertically from y = "
 "0]. The plot dimensions remain the same, but the two axes are flipped, i.e., "
@@ -489,7 +489,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:136
+#: of pygmt.src.histogram.histogram:137
 msgid ""
 "Draw the equivalent normal distribution. Select which central location and "
 "scale to use:  - ``\"mean\"``: mean and standard deviation - ``\"median\"``: "
@@ -501,44 +501,44 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:136
+#: of pygmt.src.histogram.histogram:137
 msgid ""
 "Draw the equivalent normal distribution. Select which central location and "
 "scale to use:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:139
+#: of pygmt.src.histogram.histogram:140
 msgid "``\"mean\"``: mean and standard deviation"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:140
+#: of pygmt.src.histogram.histogram:141
 msgid ""
 "``\"median\"``: median and L1 scale (1.4826 \\* median absolute deviation)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:141
+#: of pygmt.src.histogram.histogram:142
 msgid "``\"lms\"``: least median of squares (LMS) mode and scale"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:143
+#: of pygmt.src.histogram.histogram:144
 msgid ""
 "Pass a sequence of modes to draw several curves at once, e.g., ``[\"mean\", "
 "\"lms\"]``."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:146
+#: of pygmt.src.histogram.histogram:147
 msgid ""
 "**Note**: If ``wrap`` is used, only ``\"mean\"`` is available and the "
 "circular von Mises distribution is determined instead."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:149
+#: of pygmt.src.histogram.histogram:150
 msgid ""
 "Pen used to draw the distribution curve [Default is "
 "``\"0.25p,black,solid\"``]. Pass a sequence of pens to use a different pen "
@@ -547,14 +547,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:153
+#: of pygmt.src.histogram.histogram:154
 msgid ""
 "*projcode*\\[*projparams*/]\\ *width*\\|\\ *scale*. Select "
 "map :doc:`projection </projections/index>`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:155
+#: of pygmt.src.histogram.histogram:156
 msgid ""
 "[*xmin*, *xmax*, *ymin*, *ymax*] or *xmin/xmax/ymin/ymax*\\ [**+r**]"
 "[**+u**\\ *unit*]. Specify the :doc:`region </tutorials/basics/regions>` of "
@@ -562,7 +562,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:160
+#: of pygmt.src.histogram.histogram:161
 msgid ""
 "Set frame and axes attributes for the plot. It can be a bool, ``\"none\"``, "
 "a :class:`pygmt.params.Frame` or :class:`pygmt.params.Axis` object. Raw GMT "
@@ -576,12 +576,12 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:169
+#: of pygmt.src.histogram.histogram:170
 msgid "Select verbosity level [:term:`Full usage <verbose>`]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:171
+#: of pygmt.src.histogram.histogram:172
 msgid ""
 "**i**\\|\\ **o**\\ [*ncols*][*type*][**w**][**+l**\\|\\ **b**]. Select "
 "native binary input (using ``binary=\"i\"``) or output (using "
@@ -601,7 +601,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:171
+#: of pygmt.src.histogram.histogram:172
 msgid ""
 "**i**\\|\\ **o**\\ [*ncols*][*type*][**w**][**+l**\\|\\ **b**]. Select "
 "native binary input (using ``binary=\"i\"``) or output (using "
@@ -610,86 +610,86 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:176
+#: of pygmt.src.histogram.histogram:177
 msgid "**c**: int8_t (1-byte signed char)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:177
+#: of pygmt.src.histogram.histogram:178
 msgid "**u**: uint8_t (1-byte unsigned char)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:178
+#: of pygmt.src.histogram.histogram:179
 msgid "**h**: int16_t (2-byte signed int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:179
+#: of pygmt.src.histogram.histogram:180
 msgid "**H**: uint16_t (2-byte unsigned int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:180
+#: of pygmt.src.histogram.histogram:181
 msgid "**i**: int32_t (4-byte signed int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:181
+#: of pygmt.src.histogram.histogram:182
 msgid "**I**: uint32_t (4-byte unsigned int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:182
+#: of pygmt.src.histogram.histogram:183
 msgid "**l**: int64_t (8-byte signed int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:183
+#: of pygmt.src.histogram.histogram:184
 msgid "**L**: uint64_t (8-byte unsigned int)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:184
+#: of pygmt.src.histogram.histogram:185
 msgid "**f**: 4-byte single-precision float"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:185
+#: of pygmt.src.histogram.histogram:186
 msgid "**d**: 8-byte double-precision float"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:186
+#: of pygmt.src.histogram.histogram:187
 msgid "**x**: use to skip *ncols* anywhere in the record"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:188
+#: of pygmt.src.histogram.histogram:189
 msgid ""
 "For records with mixed types, append additional comma-separated combinations "
 "of *ncols* *type* (no space). The following modifiers are supported:"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:192
+#: of pygmt.src.histogram.histogram:193
 msgid "**w** after any item to force byte-swapping."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:193
+#: of pygmt.src.histogram.histogram:194
 msgid ""
 "**+l**\\|\\ **b** to indicate that the entire data file should be read as "
 "little- or big-endian, respectively."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:196
+#: of pygmt.src.histogram.histogram:197
 msgid "Full documentation is at :gmt-docs:`gmt.html#bi-full`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:199
+#: of pygmt.src.histogram.histogram:200
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode.  - ``True`` to advance to the next panel in "
@@ -700,36 +700,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:199
+#: of pygmt.src.histogram.histogram:200
 msgid ""
 "Select a specific subplot panel. Only allowed when used "
 "in :meth:`Figure.subplot` mode."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:202
+#: of pygmt.src.histogram.histogram:203
 msgid "``True`` to advance to the next panel in the selected order."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:203
+#: of pygmt.src.histogram.histogram:204
 msgid "*index* to specify the index of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:204
+#: of pygmt.src.histogram.histogram:205
 msgid "(*row*, *col*) to specify the row and column of the desired panel."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:206
+#: of pygmt.src.histogram.histogram:207
 msgid ""
 "The panel order is determined by the :meth:`Figure.subplot` method. *row*, "
 "*col* and *index* all start at 0."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:208
+#: of pygmt.src.histogram.histogram:209
 msgid ""
 "**i**\\|\\ **o**\\ *nodata*. Substitute specific values with NaN (for "
 "tabular data). For example, ``nodata=\"-9999\"`` will replace all values "
@@ -739,7 +739,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:215
+#: of pygmt.src.histogram.histogram:216
 msgid ""
 "[**~**]\\ *\"pattern\"* \\| [**~**]/\\ *regexp*/[**i**]. Only pass records "
 "that match the given *pattern* or regular expressions [Default processes all "
@@ -749,7 +749,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:222
+#: of pygmt.src.histogram.histogram:223
 msgid ""
 "[**i**\\|\\ **o**][*n*][**+c**][**+d**][**+m**\\ *segheader*][**+r** "
 "*remark*][**+t**\\ *title*]. Specify that input and/or output file(s) have "
@@ -767,7 +767,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:222
+#: of pygmt.src.histogram.histogram:223
 msgid ""
 "[**i**\\|\\ **o**][*n*][**+c**][**+d**][**+m**\\ *segheader*][**+r** "
 "*remark*][**+t**\\ *title*]. Specify that input and/or output file(s) have "
@@ -777,45 +777,45 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:229
+#: of pygmt.src.histogram.histogram:230
 msgid "**+d** to remove existing header records."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:230
+#: of pygmt.src.histogram.histogram:231
 msgid ""
 "**+c** to add a header comment with column names to the output [Default is "
 "no column names]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:232
+#: of pygmt.src.histogram.histogram:233
 msgid ""
 "**+m** to add a segment header *segheader* to the output after the header "
 "block [Default is no segment header]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:234
+#: of pygmt.src.histogram.histogram:235
 msgid ""
 "**+r** to add a *remark* comment to the output [Default is no comment]. The "
 "*remark* string may contain \\\\n to indicate line-breaks."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:237
+#: of pygmt.src.histogram.histogram:238
 msgid ""
 "**+t** to add a *title* comment to the output [Default is no title]. The "
 "*title* string may contain \\\\n to indicate line-breaks."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:241
+#: of pygmt.src.histogram.histogram:242
 msgid "Blank lines and lines starting with \\# are always skipped."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:244
+#: of pygmt.src.histogram.histogram:245
 msgid ""
 "Specify data columns for primary input in arbitrary order. Columns can be "
 "repeated and columns not listed will be skipped [Default reads all columns "
@@ -839,7 +839,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:244
+#: of pygmt.src.histogram.histogram:245
 msgid ""
 "Specify data columns for primary input in arbitrary order. Columns can be "
 "repeated and columns not listed will be skipped [Default reads all columns "
@@ -847,14 +847,14 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:248
+#: of pygmt.src.histogram.histogram:249
 msgid ""
 "For a sequence: specify individual columns in input order (e.g., "
 "``incols=(1, 0)`` for the 2nd column followed by the 1st column)."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:250
+#: of pygmt.src.histogram.histogram:251
 msgid ""
 "For a string: specify individual columns or column ranges in the format "
 "*start*\\ [:*inc*]:*stop*, where *inc* defaults to 1 if not specified, with "
@@ -870,36 +870,36 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:262
-msgid "**+l** to take the *log10* of the input values."
-msgstr ""
-
-#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
 #: of pygmt.src.histogram.histogram:263
-msgid ""
-"**+d** to divide the input values by the factor *divisor* [Default is 1]."
+msgid "**+l** to take the *log10* of the input values."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
 #: of pygmt.src.histogram.histogram:264
 msgid ""
-"**+s** to multiple the input values by the factor *scale* [Default is 1]."
+"**+d** to divide the input values by the factor *divisor* [Default is 1]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
 #: of pygmt.src.histogram.histogram:265
-msgid "**+o** to add the given *offset* to the input values [Default is 0]."
+msgid ""
+"**+s** to multiple the input values by the factor *scale* [Default is 1]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
 #: of pygmt.src.histogram.histogram:266
+msgid "**+o** to add the given *offset* to the input values [Default is 0]."
+msgstr ""
+
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
+#: of pygmt.src.histogram.histogram:267
 msgid ""
 "Add a legend entry for the symbol or line being plotted. Full documentation "
 "is at :gmt-docs:`gmt.html#l-full`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:270
+#: of pygmt.src.histogram.histogram:271
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint.  "
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
@@ -918,34 +918,34 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:270
+#: of pygmt.src.histogram.histogram:271
 msgid ""
 "Select perspective view and set the azimuth and elevation of the viewpoint."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:272
+#: of pygmt.src.histogram.histogram:273
 msgid ""
 "Accepts a single value or a sequence of two or three values: *azimuth*, "
 "(*azimuth*, *elevation*), or (*azimuth*, *elevation*, *zlevel*)."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:275
+#: of pygmt.src.histogram.histogram:276
 msgid ""
 "*azimuth*: Azimuth angle of the viewpoint in degrees [Default is 180, i.e., "
 "looking from south to north]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:277
+#: of pygmt.src.histogram.histogram:278
 msgid ""
 "*elevation*: Elevation angle of the viewpoint above the horizon [Default is "
 "90, i.e., looking straight down at nadir]."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:279
+#: of pygmt.src.histogram.histogram:280
 msgid ""
 "*zlevel*: Z-level at which 2-D elements (e.g., the plot frame) are drawn. "
 "Only applied when used together with ``zsize`` or ``zscale``. [Default is at "
@@ -953,7 +953,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:283
+#: of pygmt.src.histogram.histogram:284
 msgid ""
 "Alternatively, set ``perspective=True`` to reuse the perspective setting "
 "from the previous plotting method, or pass a string following the full GMT "
@@ -963,7 +963,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:288
+#: of pygmt.src.histogram.histogram:289
 msgid ""
 "Set transparency level, in [0-100] percent range [Default is ``0``, i.e., "
 "opaque]. Only visible when PDF or raster format output is selected. Only the "
@@ -972,7 +972,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:294
+#: of pygmt.src.histogram.histogram:295
 msgid ""
 "**y**\\|\\ **a**\\|\\ **w**\\|\\ **d**\\|\\ **h**\\|\\ **m**\\|\\ **s**\\| "
 "**c**\\ *period*\\ [/*phase*][**+c**\\ *col*]. Convert the input *x*-"
@@ -986,7 +986,7 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:294
+#: of pygmt.src.histogram.histogram:295
 msgid ""
 "**y**\\|\\ **a**\\|\\ **w**\\|\\ **d**\\|\\ **h**\\|\\ **m**\\|\\ **s**\\| "
 "**c**\\ *period*\\ [/*phase*][**+c**\\ *col*]. Convert the input *x*-"
@@ -996,57 +996,57 @@ msgid ""
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:300
+#: of pygmt.src.histogram.histogram:301
 msgid "**y**: yearly cycle (normalized)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:301
+#: of pygmt.src.histogram.histogram:302
 msgid "**a**: annual cycle (monthly)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:302
+#: of pygmt.src.histogram.histogram:303
 msgid "**w**: weekly cycle (day)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:303
+#: of pygmt.src.histogram.histogram:304
 msgid "**d**: daily cycle (hour)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:304
+#: of pygmt.src.histogram.histogram:305
 msgid "**h**: hourly cycle (minute)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:305
+#: of pygmt.src.histogram.histogram:306
 msgid "**m**: minute cycle (second)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:306
+#: of pygmt.src.histogram.histogram:307
 msgid "**s**: second cycle (second)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:307
+#: of pygmt.src.histogram.histogram:308
 msgid "**c**: custom cycle (normalized)"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:309
+#: of pygmt.src.histogram.histogram:310
 msgid "Full documentation is at :gmt-docs:`gmt.html#w-full`."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:313
+#: of pygmt.src.histogram.histogram:314
 msgid "Examples"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/histogram.py:docstring
-#: of pygmt.src.histogram.histogram:314
+#: of pygmt.src.histogram.histogram:315
 msgid ""
 "Plot a histogram of randomly generated data with custom fill color and pen "
 "style."

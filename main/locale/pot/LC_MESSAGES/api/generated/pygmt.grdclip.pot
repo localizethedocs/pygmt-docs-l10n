@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-07 21:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -145,7 +145,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdclip.py:docstring
 #: of pygmt.src.grdclip.grdclip:42
 msgid ""
-"Pass a sequence of two values in the form of (*high*, *above*), to set all "
+"Pass a sequence of two values in the form of (*high*, *above*) to set all "
 "node values greater than *high* to *above*."
 msgstr ""
 
@@ -160,9 +160,9 @@ msgstr ""
 #: of pygmt.src.grdclip.grdclip:48
 msgid ""
 "Pass a sequence of three values in the form of (*low*, *high*, *between*) to "
-"set all node values between *low* and *high* to *between*. It can also "
-"accept a sequence of sequences (e.g., list of lists or 2-D numpy array) to "
-"set different values for different ranges."
+"set all node values between *low* and *high*, inclusive, to *between*. It "
+"can also accept a sequence of sequences (e.g., list of lists or 2-D numpy "
+"array) to set different values for different ranges."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdclip.py:docstring
