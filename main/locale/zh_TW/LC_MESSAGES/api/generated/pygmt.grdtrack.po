@@ -1234,7 +1234,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdtrack.py:docstring
 #: of pygmt.src.grdtrack.grdtrack:448
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../examples/gallery/images/track_sampling.py:2
 msgid "Examples using ``pygmt.grdtrack``"
@@ -1293,6 +1293,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.grdtrack.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

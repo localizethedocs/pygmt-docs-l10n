@@ -501,6 +501,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.Figure.image.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

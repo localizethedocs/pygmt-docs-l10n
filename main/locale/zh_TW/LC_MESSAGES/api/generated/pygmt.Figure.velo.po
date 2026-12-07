@@ -838,7 +838,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/velo.py:docstring
 #: of pygmt.src.velo.velo:326
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/velo.py:docstring
 #: of pygmt.src.velo.velo:327
@@ -887,6 +887,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.Figure.velo.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

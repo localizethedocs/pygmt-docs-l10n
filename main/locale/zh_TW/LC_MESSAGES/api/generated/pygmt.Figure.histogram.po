@@ -1139,9 +1139,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.Figure.histogram.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"
-
-#~ msgid "C = cmap"
-#~ msgstr "C = cmap"

@@ -482,7 +482,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdimage.py:docstring
 #: of pygmt.src.grdimage.grdimage:195
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdimage.py:docstring
 #: of pygmt.src.grdimage.grdimage:196
@@ -576,6 +576,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.Figure.grdimage.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

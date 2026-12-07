@@ -236,7 +236,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdclip.py:docstring
 #: of pygmt.src.grdclip.grdclip:73
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../examples/gallery/images/grdclip.py:2
 msgid "Examples using ``pygmt.grdclip``"
@@ -272,6 +272,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.grdclip.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

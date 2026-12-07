@@ -454,7 +454,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdgradient.py:docstring
 #: of pygmt.src.grdgradient.grdgradient:159
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../examples/gallery/images/grdgradient_shading.py:2
 msgid "Examples using ``pygmt.grdgradient``"
@@ -512,6 +512,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.grdgradient.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

@@ -285,7 +285,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdhisteq.py:docstring
 #: of pygmt.src.grdhisteq.grdhisteq.compute_bins:88
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grdhisteq.py:docstring
 #: of pygmt.src.grdhisteq.grdhisteq.compute_bins:107
@@ -332,6 +332,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.grdhisteq.compute_bins.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

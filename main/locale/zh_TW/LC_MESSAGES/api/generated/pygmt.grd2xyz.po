@@ -679,7 +679,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/grd2xyz.py:docstring
 #: of pygmt.src.grd2xyz.grd2xyz:211
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../examples/tutorials/advanced/grid_equalization.py:2
 msgid "Examples using ``pygmt.grd2xyz``"
@@ -733,6 +733,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.grd2xyz.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

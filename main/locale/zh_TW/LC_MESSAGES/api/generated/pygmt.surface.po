@@ -763,7 +763,7 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/src/surface.py:docstring
 #: of pygmt.src.surface.surface:277
 msgid "Examples"
-msgstr ""
+msgstr "範例"
 
 #: ../../../../examples/gallery/images/gridding_with_surface.py:2
 msgid "Examples using ``pygmt.surface``"
@@ -800,6 +800,3 @@ msgstr "</div>"
 #: ../../../api/generated/pygmt.surface.rst:11
 msgid "<div style='clear:both'></div>"
 msgstr "<div style='clear:both'></div>"
-
-#~ msgid "**Aliases:**"
-#~ msgstr "**別名：**"

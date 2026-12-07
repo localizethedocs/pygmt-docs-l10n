@@ -913,7 +913,7 @@ msgstr ""
 
 #: ../../../../examples/tutorials/basics/text.py:740
 msgid ":doc:`/intro/03_figure_element`"
-msgstr ""
+msgstr ":doc:`/intro/03_figure_element`"
 
 #: ../../../../examples/tutorials/basics/text.py:742
 msgid ""
