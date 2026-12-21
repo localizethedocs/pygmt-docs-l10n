@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-30 17:20:42 +0800",
-      "hash" : "317858e40448c24dcdae63df5d3daefb014982b0",
-      "title" : "Fix a few broken links (#5002)"
+      "date" : "2026-12-21 11:08:56 +0800",
+      "hash" : "14a99b14c7b2e0f998c453881ef06ad2b3629cea",
+      "title" : "Figure.region: returns None if region is not set previously (#5055)"
     }
   },
   "type" : "branch",
