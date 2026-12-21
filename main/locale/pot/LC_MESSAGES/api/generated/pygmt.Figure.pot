@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 17:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -34,8 +34,10 @@ msgid ""
 "to a file using :meth:`pygmt.Figure.savefig`."
 msgstr ""
 
+#: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/__init__.py:docstring
+#: of pygmt.Figure.region:4
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/figure.py:docstring
-#: of pygmt.figure.Figure:8
+#: pygmt.figure.Figure:8
 msgid "Examples"
 msgstr ""
 
@@ -52,7 +54,7 @@ msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/__init__.py:docstring
 #: of pygmt.Figure.region:1
-msgid "The geographic WESN bounding box for the current figure."
+msgid "The WSEN bounding box of the current plot in the figure."
 msgstr ""
 
 #: ../../../api/generated/pygmt.Figure.rst:19
@@ -62,7 +64,7 @@ msgstr ""
 #: ../../../api/generated/pygmt.Figure.rst:178:<autosummary>:1
 msgid ""
 ":py:obj:`Figure.basemap <pygmt.Figure.basemap>`\\ \\(\\[projection\\, "
-"zscale\\, zsize\\, ...\\]\\)"
+"region\\, frame\\, ...\\]\\)"
 msgstr ""
 
 #: ../../../api/generated/pygmt.Figure.rst:178:<autosummary>:1
