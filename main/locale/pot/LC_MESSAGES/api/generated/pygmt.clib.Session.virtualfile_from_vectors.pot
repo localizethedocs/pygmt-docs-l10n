@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PyGMT main\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 20:45+0000\n"
+"POT-Creation-Date: 2026-12-28 18:31+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -54,9 +54,8 @@ msgstr ""
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
 #: of pygmt.clib.session.Session.virtualfile_from_vectors:13
 msgid ""
-"If the arrays are C contiguous blocks of memory, they will be passed without "
-"copying to GMT. If they are not (e.g., they are columns of a 2-D array), "
-"they will need to be copied to a contiguous block."
+"If numeric arrays are C contiguous and use native byte order, they are "
+"passed to GMT without copying. Other layouts or byte orders require a copy."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
@@ -65,7 +64,7 @@ msgid "Parameters"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
-#: of pygmt.clib.session.Session.virtualfile_from_vectors:18
+#: of pygmt.clib.session.Session.virtualfile_from_vectors:17
 msgid ""
 "A sequence of vectors that will be stored in the dataset. All must be of the "
 "same size."
@@ -77,14 +76,14 @@ msgid "Yields"
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
-#: of pygmt.clib.session.Session.virtualfile_from_vectors:21
+#: of pygmt.clib.session.Session.virtualfile_from_vectors:20
 msgid ""
 "*fname* -- The name of virtual file. Pass this as a file name argument to a "
 "GMT module."
 msgstr ""
 
 #: ../../../../../../.conda/lib/python3.15/site-packages/pygmt/clib/session.py:docstring
-#: of pygmt.clib.session.Session.virtualfile_from_vectors:24
+#: of pygmt.clib.session.Session.virtualfile_from_vectors:23
 msgid "Examples"
 msgstr ""
 
